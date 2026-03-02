@@ -1,0 +1,137 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f2f7f2;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  max-width: 500px;
+  margin: 40px auto;
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.brand {
+  text-align: center;
+  color: green;
+  margin-bottom: 5px;
+}
+
+.subtitle {
+  text-align: center;
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+label {
+  display: block;
+  margin-top: 15px;
+  font-weight: bold;
+}
+
+input, select, textarea {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+textarea {
+  resize: none;
+  height: 80px;
+}
+
+button {
+  width: 100%;
+  margin-top: 20px;
+  padding: 10px;
+  background: green;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: darkgreen;
+}
+
+.reports {
+  margin-top: 30px;
+}
+
+.report-card {
+  background: #f4fdf4;
+  border-left: 5px solid green;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 6px;
+}
+
+.status {
+  font-weight: bold;
+  margin-top: 5px;
+}
+
+.pending {
+  color: orange;
+}
+
+.fixed {
+  color: green;
+}
+
+.mark-fixed {
+  margin-top: 10px;
+  padding: 5px 10px;
+  background: green;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.mark-fixed:hover {
+  background: darkgreen;
+}
+
+.report-counter {
+  background-color: #e6f7ff;
+  padding: 15px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  border-left: 5px solid #00b300;
+}
+
+.report-counter h2 {
+  margin-bottom: 10px;
+  color: #007700;
+}
+
+.report-counter p {
+  margin: 4px 0;
+  font-weight: bold;
+}
+
+h1 {
+  text-align: center;
+  margin-top: 20px;
+}
+
+body > p {
+  text-align: center;
+  margin-bottom: 20px;
+  color: gray;
+}
+
+footer {
+  text-align: center;
+  margin-top: 40px;
+  padding: 15px;
+  background-color: #f2f2f2;
+  font-size: 14px;
+}

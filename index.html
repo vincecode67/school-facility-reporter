@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>NMSSS</title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>NMS Fix-It Campus</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  
+  <h1>School Facility Reporting System</h1>
+  <p>Capstone Project - Grade 12 STEM - A</p>
+
+  <div class="container">
+    <h1 class="brand">NMS Fix-It Campus</h1>
+    <p class="subtitle">School Facility Reporting System</p>
+
+    <form id="reportForm">
+
+      <label>Reporter Name</label>
+      <input type="text" id="reporterName" placeholder="Your full name" required>
+
+      <label>Grade & Section</label>
+      <input type="text" id="gradeSection" placeholder="e.g. Grade 12 - STEM A" required>
+
+      <label>Location</label>
+      <input type="text" id="location" placeholder="e.g. Building A - 2nd Floor" required>
+
+      <label>Facility Type</label>
+      <select id="facilityType" required>
+        <option value="">Select Facility</option>
+        <option value="Chair">Chair</option>
+        <option value="Table">Table</option>
+        <option value="Electric Fan">Electric Fan</option>
+        <option value="Light">Light</option>
+        <option value="CR">Comfort Room</option>
+        <option value="Glass">Glass</option>
+        <option value="TV">TV</option>
+        <option value="Whiteboard">Whiteboard</option>
+        <option value="Door">Door</option>
+        <option value="Windows">Windows</option>
+        <option value="Air Conditioner">Air Conditioner</option>
+        <option value="Walls/Ceilings">Walls/Ceilings</option>
+        <option value="Armchair/Table">Armchair/Table</option>
+        <option value="Others">Others</option>
+      </select>
+
+      <input type="text" id="otherIssue" placeholder="Specify other issue" style="display:none;">
+
+      <label>Issue Description</label>
+      <textarea id="description" placeholder="Describe the issue..." required></textarea>
+
+      <label>Priority Level</label>
+      <select id="priority" required>
+        <option value="">Select Priority</option>
+        <option value="Emergency (within 24 hrs)">Emergency (within 24 hrs)</option>
+        <option value="Urgent (2-3 days)">Urgent (2-3 days)</option>
+        <option value="Routine (4-7 days)">Routine (4-7 days)</option>
+      </select>
+
+      <button type="submit">Submit Report</button>
+      <p id="submitMessage" style="color: green; font-weight: bold; display: none;">Report Submitted!</p>
+    </form>
+
+    <section class="reports">
+      <h2>Submitted Facility Reports</h2>
+      <div id="reportList"></div>
+    </section>
+  </div>
+
+  <section class="report-counter">
+    <h2>Report Dashboard</h2>
+    <p>Total Reports: <span id="totalReports">0</span></p>
+    <p>Pending Reports: <span id="pendingReports">0</span></p>
+    <p>Fixed Reports: <span id="fixedReports">0</span></p>
+  </section>
+  
+  </div>
+
+<footer>
+  <p>© 2026 School Facility Reporting System | Developed by Arellano, Daganio, Delos Reyes, Rollon</p>
+</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+    <script  src="./script.js"></script>
+
+  </body>
+  
+</html>
